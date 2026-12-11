@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b0b18" />
+
+    <meta
+      name="description"
+      content="Portfólio de Daniele Santos, desenvolvedora Front-end. Conheça meus projetos e habilidades."
+    />
+
+    <title>Daniele Santos | Desenvolvedora Front-end</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <!-- MENU -->
+    <header class="header">
+      <a href="#inicio" class="logo">
+        <!-- <img src="img/logo0.png" alt="Logo Daniele Santos" /> -->
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Abrir menu"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="nav">
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre mim</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#skills">Skills</a>
+        <a href="#contato" class="nav-contact">Contato</a>
+      </nav>
+
+      <div class="social-header">
+        <a
+          href="https://www.linkedin.com/in/daniele-santos-638621150/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="LinkedIn"
+        >
+          <img src="img/link2.png" alt="" />
+        </a>
+
+        <a href="mailto:dani.jesus1080@gmail.com" aria-label="E-mail">
+          <img src="img/email4.png" alt="" />
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <!-- APRESENTAÇÃO -->
+      <section class="hero" id="inicio">
+        <div class="hero-content">
+          <div class="hero-text">
+            <span class="tag">
+              <span class="status-dot"></span>
+              Olá, seja bem-vindo(a) ao meu portfólio!
+            </span>
+
+            <h1>Olá, sou <span>Daniele Santos</span></h1>
+
+            <h2>Desenvolvedora <span>Front-end</span></h2>
+
+            <p class="hero-description">
+              Transformando ideias em experiências digitais criativas, modernas
+              e funcionais.
+            </p>
+
+            <p class="formation">
+              Formação em Análise e Desenvolvimento de Sistemas.
+            </p>
+
+            <div class="hero-buttons">
+              <a href="#projetos" class="btn btn-primary">
+                Ver meus projetos
+              </a>
+
+              <a href="#contato" class="btn btn-outline"> Entre em contato </a>
+            </div>
+
+            <div class="hero-social">
+              <a
+                href="https://github.com/daniele0202/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub
+              </a>
+
+              <a
+                href="https://www.instagram.com/danieledev_/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Instagram
+              </a>
+
+              <a
+                href="https://wa.me/79988457609"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                WhatsApp
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-image">
+            <div class="image-glow"></div>
+
+            <img
+              src="img/foto4.png"
+              alt="Foto de Daniele Santos"
+              id="fotoperfil"
+            />
+
+            <div class="floating-card">
+              <span>💻</span>
+              <div>
+                <strong>Front-end</strong>
+                <small>Desenvolvimento Web</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <a href="#sobre" class="scroll-down"> Explore meu portfólio ↓ </a>
+      </section>
+
+      <!-- SOBRE MIM -->
+      <section class="about section" id="sobre">
+        <div class="section-title">
+          <span>CONHEÇA UM POUCO MAIS</span>
+          <h2>Sobre <span>mim</span></h2>
+        </div>
+
+        <div class="about-content">
+          <div class="about-icon">
+            <img src="img/notbook.png" alt="Ilustração de notebook" />
+          </div>
+
+          <div class="about-text">
+            <h3>Prazer, sou Daniele!</h3>
+
+            <p>
+              Sou uma desenvolvedora em início de carreira, apaixonada por
+              tecnologia e pelo desenvolvimento de soluções digitais.
+            </p>
+
+            <p>
+              Tenho conhecimentos em desenvolvimento Front-end, adquiridos por
+              meio de cursos, projetos pessoais e prática constante.
+            </p>
+
+            <p>
+              Estou sempre buscando aprender novas tecnologias, aprimorar minhas
+              habilidades e transformar ideias em projetos funcionais e
+              intuitivos.
+            </p>
+
+            <p>
+              Meu objetivo é conquistar uma oportunidade profissional para
+              aplicar meus conhecimentos, contribuir com uma equipe e crescer na
+              área de desenvolvimento.
+            </p>
+
+            <a href="#contato" class="btn btn-primary"> Vamos conversar? </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJETOS -->
+      <section class="projects section" id="projetos">
+        <div class="section-title">
+          <span>MEU TRABALHO</span>
+          <h2>Meus <span>projetos</span></h2>
+          <p>Alguns projetos que desenvolvi durante minha jornada.</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-image">
+              <img
+                src="img/bercario.png"
+                alt="Projeto de site de berçário educacional"
+              />
+            </div>
+
+            <div class="project-info">
+              <span class="project-number">01 / PROJETO</span>
+              <h3>Berçário Educacional</h3>
+              <p>Desenvolvimento de site institucional.</p>
+              <span class="project-soon">Projeto em breve</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image">
+              <img src="img/advocacia.png" alt="Projeto de site de advocacia" />
+            </div>
+
+            <div class="project-info">
+              <span class="project-number">02 / PROJETO</span>
+              <h3>Site de Advocacia</h3>
+              <p>Site institucional para escritório de advocacia.</p>
+              <a
+                href="https://daniele0202.github.io/site_advocacia/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+              >
+                Visualizar projeto ↗
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image">
+              <img
+                src="img/vitoria.png"
+                alt="Projeto de site de oficina mecânica"
+              />
+            </div>
+
+            <div class="project-info">
+              <span class="project-number">03 / PROJETO</span>
+              <h3>Oficina Mecânica</h3>
+              <p>Site para apresentação de serviços automotivos.</p>
+              <a
+                href="https://daniele0202.github.io/oficinamecanica/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+              >
+                Visualizar projeto ↗
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image">
+              <img
+                src="img/escola1.png"
+                alt="Projeto de site institucional escolar"
+              />
+            </div>
+
+            <div class="project-info">
+              <span class="project-number">04 / PROJETO</span>
+              <h3>Site Institucional</h3>
+              <p>Projeto de apresentação institucional.</p>
+              <span class="project-soon">Projeto em breve</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image">
+              <img
+                src="img/escola2.png"
+                alt="Segundo projeto de site institucional escolar"
+              />
+            </div>
+
+            <div class="project-info">
+              <span class="project-number">05 / PROJETO</span>
+              <h3>Site Institucional</h3>
+              <p>Desenvolvimento de interface para instituição.</p>
+              <span class="project-soon">Projeto em breve</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image">
+              <img
+                src="img/escola3.png"
+                alt="Projeto de site institucional escolar"
+              />
+            </div>
+
+            <div class="project-info">
+              <span class="project-number">06 / PROJETO</span>
+              <h3>Modelo de Escola</h3>
+              <p>Site institucional para ambiente educacional.</p>
+              <a
+                href="https://daniele0202.github.io/modeloescola/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+              >
+                Visualizar projeto ↗
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section class="skills section" id="skills">
+        <div class="section-title">
+          <span>TECNOLOGIAS</span>
+          <h2>Minhas <span>Skills</span></h2>
+          <p>Ferramentas e tecnologias que fazem parte da minha jornada.</p>
+        </div>
+
+        <div class="skills-group">
+          <h3>Conhecimentos</h3>
+
+          <div class="skills-grid">
+            <div class="skill-card">
+              <img src="img/html.png" alt="HTML5" />
+              <h4>HTML5</h4>
+            </div>
+
+            <div class="skill-card">
+              <img src="img/css.png" alt="CSS3" />
+              <h4>CSS3</h4>
+            </div>
+
+            <div class="skill-card">
+              <img src="img/js.png" alt="JavaScript" />
+              <h4>JavaScript</h4>
+            </div>
+
+            <div class="skill-card">
+              <img src="img/react.png" alt="React" />
+              <h4>React</h4>
+            </div>
+
+            <div class="skill-card">
+              <img src="img/bot.png" alt="Bootstrap" />
+              <h4>Bootstrap</h4>
+            </div>
+
+            <div class="skill-card">
+              <img src="img/github1.png" alt="GitHub" />
+              <h4>GitHub</h4>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills-group learning">
+          <h3>Em aprendizado</h3>
+
+          <div class="skills-grid">
+            <div class="skill-card">
+              <img src="img/react.png" alt="React" />
+              <h4>React</h4>
+            </div>
+
+            <div class="skill-card">
+              <img src="img/node.png" alt="Node.js" />
+              <h4>Node.js</h4>
+            </div>
+
+            <div class="skill-card">
+              <img src="img/bd.png" alt="Banco de dados" />
+              <h4>Banco de dados</h4>
+            </div>
+
+            <div class="skill-card">
+              <img src="img/git.png" alt="Git" />
+              <h4>Git</h4>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTATO -->
+      <section class="contact section" id="contato">
+        <div class="section-title">
+          <span>VAMOS CONVERSAR?</span>
+          <h2>Entre em <span>contato</span></h2>
+          <p>
+            Estou aberta a oportunidades e novos desafios. Será um prazer
+            conversar com você!
+          </p>
+        </div>
+
+        <div class="contact-cards">
+          <a href="mailto:dani.jesus1080@gmail.com" class="contact-card">
+            <img src="img/email4.png" alt="" />
+            <h3>E-mail</h3>
+            <p>Envie uma mensagem</p>
+          </a>
+
+          <a
+            href="https://wa.me/79988457609"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-card"
+          >
+            <img src="img/zap.png" alt="" />
+            <h3>WhatsApp</h3>
+            <p>Vamos conversar</p>
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/daniele-santos-638621150/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-card"
+          >
+            <img src="img/link2.png" alt="" />
+            <h3>LinkedIn</h3>
+            <p>Conecte-se comigo</p>
+          </a>
+
+          <a
+            href="https://github.com/daniele0202/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-card"
+          >
+            <img src="img/github3.png" alt="" />
+            <h3>GitHub</h3>
+            <p>Conheça meus códigos</p>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+      <a href="#inicio" class="footer-logo">Daniele Santos</a>
+
+      <p>Desenvolvido com dedicação por Daniele Santos.</p>
+
+      <span>© 2026 - Todos os direitos reservados.</span>
+    </footer>
+  </body>
+</html>
